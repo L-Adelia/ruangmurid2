@@ -1,0 +1,48 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">RuangMurid</string>
+
+    <!-- Login -->
+    <string name="login_title">Login RUANGMURID</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+
+    <!-- Register -->
+    <string name="register_title">Registrasi Akun</string>
+    <string name="btn_daftar">Daftar</string>
+
+    <!-- Profile / Dashboard -->
+    <string name="welcome_user">Selamat datang, %1$s</string>
+    <string name="menu_materi">Kelola Materi</string>
+    <string name="menu_forum">Forum Diskusi</string>
+    <string name="menu_jadwal">Jadwal Kelas</string>
+    <string name="menu_logout">Logout</string>
+
+    <!-- Materi -->
+    <string name="materi_title">Daftar Materi</string>
+    <string name="materi_add">Tambah Materi</string>
+    <string name="materi_judul_hint">Judul Materi</string>
+    <string name="materi_deskripsi_hint">Deskripsi</string>
+    <string name="materi_guru_hint">Guru Pengajar</string>
+    <string name="materi_link_hint">Link Materi</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+
+    <!-- Forum -->
+    <string name="forum_title">Forum Diskusi</string>
+    <string name="forum_hint">Tulis komentar...</string>
+    <string name="forum_btn_kirim">Kirim</string>
+
+    <!-- Jadwal -->
+    <string name="jadwal_title">Jadwal Kelas</string>
+    <string name="jadwal_add">Tambah Jadwal</string>
+    <string name="jadwal_hari_hint">Hari (contoh: Senin)</string>
+    <string name="jadwal_jam_hint">Jam (HH:mm)</string>
+    <string name="jadwal_materi_hint">Materi</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_title">Pengingat Belajar</string>
+    <string name="notif_content">Saatnya belajar: %1$s</string>
+</resources>

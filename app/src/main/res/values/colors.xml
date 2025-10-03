@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna utama -->
+    <color name="navy_primary">#0A2463</color>
+    <color name="navy_dark">#051C3F</color>
+    <color name="blue_accent">#3E92CC</color>
+    <color name="blue_light">#6CB4EE</color>
+
+    <!-- Warna netral -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="gray_dark">#616161</color>
+
+    <!-- Warna aksi -->
+    <color name="red">#FF5252</color>
+    <color name="green">#4CAF50</color>
+
+    <!-- 🔹 Alias untuk dipakai di styles.xml -->
+    <color name="colorPrimary">@color/navy_primary</color>
+    <color name="colorPrimaryDark">@color/navy_dark</color>
+    <color name="colorAccent">@color/blue_accent</color>
+    <color name="colorBackground">@color/white</color>
+    <color name="colorTextPrimary">@color/gray_dark</color>
+    <color name="colorTextSecondary">@color/gray</color>
+    <color name="colorDanger">@color/red</color>
+</resources>
